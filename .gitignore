@@ -1,0 +1,9 @@
+
+# Local Python environment and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.env
